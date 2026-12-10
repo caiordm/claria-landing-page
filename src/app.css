@@ -178,6 +178,18 @@
 	vertical-align: middle;
 }
 
+.texture-hero {
+	background-color: var(--color-light-surface, #fcfbff);
+	background-image:
+		radial-gradient(at 85% 15%, rgba(200, 183, 255, 0.28) 0px, transparent 50%),
+		radial-gradient(at 15% 85%, rgba(220, 245, 255, 0.45) 0px, transparent 50%),
+		radial-gradient(rgba(72, 64, 103, 0.12) 1.25px, transparent 1.25px);
+	background-size:
+		100% 100%,
+		100% 100%,
+		24px 24px;
+}
+
 .texture-dots {
 	background-image: radial-gradient(rgba(72, 64, 103, 0.14) 1.25px, transparent 1.25px);
 	background-size: 22px 22px;

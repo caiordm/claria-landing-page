@@ -19,77 +19,75 @@
 </script>
 
 <!-- Oversized Hero Section -->
-<section class="max-w-[1200px] mx-auto px-page-margin pt-12 pb-16 lg:pt-20 lg:pb-section-lg">
-	<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-		<div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
-			<div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-ciano-tint border border-cinza-lavanda">
-				<span class="w-2.5 h-2.5 rounded-full bg-ciano shrink-0" aria-hidden="true"></span>
-				<span class="font-label text-label-md text-escuro">
-					Educação Infantil e Fundamental I · Alinhada ao UDL
-				</span>
-			</div>
-
-			<h1 class="font-display text-display-xl-mobile lg:text-display-xl text-light-on-surface text-balance">
-				Cada jeito de
-				<span class="font-serif italic text-light-primary word-texture-highlight px-1">aprender</span>
-				importa.
-			</h1>
-
-			<p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
-				A ClarIA não substitui o caderno — ela requalifica o tempo de tela com atividades em etapas curtas, reforço guiado e acessibilidade desenhada para toda a turma.
-			</p>
-
-			<div class="flex flex-wrap items-center gap-gutter-md pt-2">
-				<a
-					href="#agendar"
-					class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ameixa focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.98] transition-colors duration-state-change ease-state-change"
-				>
-					<span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_today</span>
-					<span>Agendar demonstração</span>
-				</a>
-
-				<a
-					href="#experimente"
-					class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-lavanda-tint text-light-primary border border-lavanda font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.98] transition-colors duration-state-change ease-state-change"
-				>
-					<span>Ver como funciona</span>
-				</a>
-			</div>
-
-			<div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-4 border-t border-light-outline-variant w-full max-w-xl">
-				<div class="flex items-center gap-2 text-light-on-surface">
-					<span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">verified</span>
-					<span class="font-caption text-caption">Alinhada à BNCC e LBI</span>
+<section class="texture-hero">
+	<div class="max-w-[1200px] mx-auto px-page-margin pt-12 pb-16 lg:pt-20 lg:pb-section-lg">
+		<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+			<div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+				<div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-ciano-tint border border-cinza-lavanda">
+					<span class="w-2.5 h-2.5 rounded-full bg-ciano shrink-0" aria-hidden="true"></span>
+					<span class="font-label text-label-md text-escuro">Desenho universal para aprendizagem</span>
 				</div>
-				<div class="flex items-center gap-2 text-light-on-surface">
-					<span class="material-symbols-outlined text-[18px] text-violeta" aria-hidden="true">auto_awesome</span>
-					<span class="font-caption text-caption">Desenho Universal (UDL)</span>
-				</div>
-				<div class="flex items-center gap-2 text-light-on-surface">
-					<span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">visibility</span>
-					<span class="font-caption text-caption">Sem anúncios ou excessos</span>
-				</div>
-			</div>
-		</div>
 
-		<div class="lg:col-span-5">
-			<div class="relative rounded-xl bg-lavanda-tint texture-grid p-4 border border-lavanda">
-				<img
-					src="/images/hero-sala.avif"
-					alt="Educadora acompanhando estudante em atividade na plataforma ClarIA em sala de aula iluminada"
-					class="w-full aspect-[4/3] object-cover rounded-lg"
-				/>
-				<div class="mt-4 rounded-md bg-light-surface p-4 border border-light-outline-variant flex items-center justify-between gap-4">
-					<div class="flex flex-col gap-1 min-w-0">
-						<span class="font-label text-label-md text-light-on-surface">Trilha de Leitura Visual</span>
-						<span class="font-caption text-caption text-light-on-surface-variant">
-							Etapa 2 de 4 · Ritmo respeitado
-						</span>
+				<h1 class="font-display text-display-xl-mobile lg:text-display-xl text-light-on-surface text-balance">
+					Cada jeito de
+					<span class="font-serif italic text-light-primary word-texture-highlight px-1">aprender</span>
+					importa.
+				</h1>
+
+				<p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+					A ClarIA não substitui o caderno — ela requalifica o tempo de tela com atividades em etapas curtas, reforço guiado e acessibilidade desenhada para toda a turma.
+				</p>
+
+				<div class="flex flex-wrap items-center gap-gutter-md pt-2">
+					<a
+						href="#agendar"
+						class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ameixa focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.98] transition-colors duration-state-change ease-state-change"
+					>
+						<span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_today</span>
+						<span>Agendar demonstração</span>
+					</a>
+
+					<a
+						href="#experimente"
+						class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-lavanda-tint text-light-primary border border-lavanda font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.98] transition-colors duration-state-change ease-state-change"
+					>
+						<span>Ver como funciona</span>
+					</a>
+				</div>
+
+				<div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-4 border-t border-light-outline-variant w-full max-w-xl">
+					<div class="flex items-center gap-2 text-light-on-surface">
+						<span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">verified</span>
+						<span class="font-caption text-caption">Alinhada à BNCC e LBI</span>
 					</div>
-					<div class="w-20 shrink-0 flex flex-col items-end gap-1.5">
-						<span class="font-caption text-caption text-light-on-surface tabular-nums">50%</span>
-						<div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
-							<div class="w-1/2 h-full rounded-full bg-ciano"></div>
+					<div class="flex items-center gap-2 text-light-on-surface">
+						<span class="material-symbols-outlined text-[18px] text-violeta" aria-hidden="true">auto_awesome</span>
+						<span class="font-caption text-caption">Desenho Universal (UDL)</span>
+					</div>
+					<div class="flex items-center gap-2 text-light-on-surface">
+						<span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">visibility</span>
+						<span class="font-caption text-caption">Sem anúncios ou excessos</span>
+					</div>
+				</div>
+			</div>
+
+			<div class="lg:col-span-5">
+				<div class="relative rounded-xl bg-lavanda-tint texture-grid p-4 border border-lavanda">
+					<img
+						src="/images/hero-sala.avif"
+						alt="Educadora acompanhando estudante em atividade na plataforma ClarIA em sala de aula iluminada"
+						class="w-full aspect-[4/3] object-cover rounded-lg"
+					/>
+					<div class="mt-4 rounded-md bg-light-surface p-4 border border-light-outline-variant flex items-center justify-between gap-4">
+						<div class="flex flex-col gap-1 min-w-0">
+							<span class="font-label text-label-md text-light-on-surface">Trilha de Leitura Visual</span>
+							<span class="font-caption text-caption text-light-on-surface-variant">Etapa 2 de 4 · Ritmo respeitado</span>
+						</div>
+						<div class="w-20 shrink-0 flex flex-col items-end gap-1.5">
+							<span class="font-caption text-caption text-light-on-surface tabular-nums">50%</span>
+							<div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+								<div class="w-1/2 h-full rounded-full bg-ciano"></div>
+							</div>
 						</div>
 					</div>
 				</div>
@@ -111,7 +109,7 @@
 					<span class="font-serif italic text-ambar">planejamento</span>
 					à sala
 				</h2>
-				<p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+				<p class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty">
 					A ClarIA apoia professores regentes, equipes de atendimento especializado e coordenação pedagógica com trilhas que respeitam o ritmo de cada turma.
 				</p>
 				<div class="pt-2">
@@ -131,7 +129,7 @@
 					</div>
 					<div class="flex flex-col gap-1.5">
 						<h3 class="font-title text-title-md text-dark-on-surface">Missões “Da Tela para o Caderno”</h3>
-						<p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+						<p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
 							Ao final de uma microaula de 5 minutos, a ClarIA convida a criança a deixar o aparelho de lado e praticar a escrita ou o desenho no papel.
 						</p>
 					</div>
@@ -143,7 +141,7 @@
 					</div>
 					<div class="flex flex-col gap-1.5">
 						<h3 class="font-title text-title-md text-dark-on-surface">Dose diária com despedida saudável</h3>
-						<p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+						<p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
 							Sem rolagem infinita: quando a atividade do dia termina, a ClarIA encerra a sessão com carinho e incentiva o retorno às brincadeiras.
 						</p>
 					</div>
@@ -155,7 +153,7 @@
 					</div>
 					<div class="flex flex-col gap-1.5">
 						<h3 class="font-title text-title-md text-dark-on-surface">Progresso que só soma, sem punição</h3>
-						<p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+						<p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
 							Zero cronômetros ou perda de vidas. Cada desafio concluído constrói o Álbum de Palavras do estudante e gera dados claros para a professora.
 						</p>
 					</div>
@@ -167,7 +165,7 @@
 					</div>
 					<div class="flex flex-col gap-1.5">
 						<h3 class="font-title text-title-md text-dark-on-surface">Alívio real para a docente</h3>
-						<p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+						<p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
 							A professora envia o conteúdo da semana e a plataforma transforma o material em microaulas acessíveis, eliminando horas de adaptação manual.
 						</p>
 					</div>
@@ -242,40 +240,40 @@
 			</p>
 		</div>
 
-		<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
-			<article class="h-full flex flex-col justify-between gap-6 p-8 rounded-xl bg-lavanda-tint border border-lavanda">
-				<div class="flex flex-col gap-4">
-					<div class="w-12 h-12 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
-						<span class="material-symbols-outlined text-[24px]" aria-hidden="true">visibility</span>
+		<div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-gutter-lg items-stretch">
+			<article class="h-full flex flex-col justify-between gap-4 md:gap-6 p-5 sm:p-6 md:p-8 rounded-xl bg-lavanda-tint border border-lavanda">
+				<div class="flex flex-col gap-3 md:gap-4">
+					<div class="w-10 h-10 md:w-12 md:h-12 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+						<span class="material-symbols-outlined text-[20px] md:text-[24px]" aria-hidden="true">visibility</span>
 					</div>
-					<h3 class="font-headline text-headline-sm text-light-on-surface">Múltiplos meios de representação</h3>
-					<p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+					<h3 class="font-headline text-xl md:text-headline-sm text-light-on-surface">Múltiplos meios de representação</h3>
+					<p class="font-body text-sm sm:text-base md:text-body-md text-light-on-surface-variant text-pretty">
 						O mesmo conteúdo pode ser explorado por texto limpo, imagem associativa ou apoio sonoro, respeitando como cada estudante compreende melhor.
 					</p>
 				</div>
 				<span class="font-label text-label-md text-light-primary">O quê da aprendizagem</span>
 			</article>
 
-			<article class="h-full flex flex-col justify-between gap-6 p-8 rounded-xl bg-ciano-tint border border-cinza-lavanda">
-				<div class="flex flex-col gap-4">
-					<div class="w-12 h-12 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
-						<span class="material-symbols-outlined text-[24px]" aria-hidden="true">touch_app</span>
+			<article class="h-full flex flex-col justify-between gap-4 md:gap-6 p-5 sm:p-6 md:p-8 rounded-xl bg-ciano-tint border border-cinza-lavanda">
+				<div class="flex flex-col gap-3 md:gap-4">
+					<div class="w-10 h-10 md:w-12 md:h-12 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+						<span class="material-symbols-outlined text-[20px] md:text-[24px]" aria-hidden="true">touch_app</span>
 					</div>
-					<h3 class="font-headline text-headline-sm text-light-on-surface">Múltiplos meios de ação</h3>
-					<p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+					<h3 class="font-headline text-xl md:text-headline-sm text-light-on-surface">Múltiplos meios de ação</h3>
+					<p class="font-body text-sm sm:text-base md:text-body-md text-light-on-surface-variant text-pretty">
 						Respostas por toque, seleção visual ou etapas guiadas reduzem barreiras motoras e de escrita para que o aluno mostre o que sabe.
 					</p>
 				</div>
 				<span class="font-label text-label-md text-light-primary">Como da aprendizagem</span>
 			</article>
 
-			<article class="h-full flex flex-col justify-between gap-6 p-8 rounded-xl bg-ambar-tint border border-cinza-lavanda">
-				<div class="flex flex-col gap-4">
-					<div class="w-12 h-12 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
-						<span class="material-symbols-outlined text-[24px]" aria-hidden="true">favorite</span>
+			<article class="h-full flex flex-col justify-between gap-4 md:gap-6 p-5 sm:p-6 md:p-8 rounded-xl bg-ambar-tint border border-cinza-lavanda">
+				<div class="flex flex-col gap-3 md:gap-4">
+					<div class="w-10 h-10 md:w-12 md:h-12 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+						<span class="material-symbols-outlined text-[20px] md:text-[24px]" aria-hidden="true">favorite</span>
 					</div>
-					<h3 class="font-headline text-headline-sm text-light-on-surface">Múltiplos meios de engajamento</h3>
-					<p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+					<h3 class="font-headline text-xl md:text-headline-sm text-light-on-surface">Múltiplos meios de engajamento</h3>
+					<p class="font-body text-sm sm:text-base md:text-body-md text-light-on-surface-variant text-pretty">
 						Metas curtas, zero cronômetro punitivo e retorno gentil mantêm a motivação sem gerar sobrecarga ou frustração.
 					</p>
 				</div>

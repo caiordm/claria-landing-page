@@ -9,7 +9,7 @@
 				alt="Símbolo oficial da ClarIA"
 				class="w-10 h-10 rounded-DEFAULT object-cover shrink-0"
 			/>
-			<span class="font-headline text-headline-sm text-light-on-surface tracking-tight">ClarIA</span>
+			<span class="font-headline text-headline-sm text-light-on-surface tracking-tight">Clar<span class="text-violeta font-headline text-headline-sm text-light-on-surface tracking-tight">IA</span></span>
 		</a>
 
 		<nav aria-label="Navegação principal" class="hidden md:flex items-center gap-gutter-xl">
