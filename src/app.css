@@ -1,0 +1,319 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+
+@theme {
+	/* Cores */
+	--color-escuro: #141832;
+	--color-branco-suave: #fcfbff;
+	--color-superficie: #ebeefa;
+	--color-ameixa: #484067;
+	--color-cinza-lavanda: #d9dced;
+	--color-lavanda: #c8b7ff;
+	--color-violeta: #9d7dff;
+	--color-ciano: #00c0e8;
+	--color-ambar: #fbb55e;
+	--color-ciano-tint: #dcf5ff;
+	--color-ambar-tint: #ffeedd;
+	--color-lavanda-tint: #f5eeff;
+	--color-success: #1b7a4b;
+	--color-on-success: #ffffff;
+
+	--color-light-primary: #141832;
+	--color-light-on-primary: #ffffff;
+	--color-light-primary-container: #e7deff;
+	--color-light-on-primary-container: #141832;
+	--color-light-secondary: #00677e;
+	--color-light-on-secondary: #ffffff;
+	--color-light-secondary-container: #dcf5ff;
+	--color-light-on-secondary-container: #001f28;
+	--color-light-surface: #fcfbff;
+	--color-light-surface-container: #ebeefa;
+	--color-light-surface-container-high: #dfe0ff;
+	--color-light-on-surface: #141832;
+	--color-light-on-surface-variant: #484067;
+	--color-light-outline: #727594;
+	--color-light-outline-variant: #d9dced;
+
+	--color-dark-primary: #c8b7ff;
+	--color-dark-on-primary: #141832;
+	--color-dark-primary-container: #332b50;
+	--color-dark-on-primary-container: #e7deff;
+	--color-dark-secondary: #41d7ff;
+	--color-dark-on-secondary: #001f28;
+	--color-dark-surface: #141832;
+	--color-dark-surface-container: #2b2f4a;
+	--color-dark-surface-container-high: #414561;
+	--color-dark-on-surface: #fcfbff;
+	--color-dark-on-surface-variant: #d9dced;
+	--color-dark-outline: #8b8faf;
+	--color-dark-outline-variant: #414561;
+
+	/* Border radius */
+	--radius-sm: 10px;
+	--radius-DEFAULT: 16px;
+	--radius-md: 24px;
+	--radius-lg: 28px;
+	--radius-xl: 36px;
+
+	/* Espaçamentos customizados */
+	--spacing-gutter-xs: 4px;
+	--spacing-gutter-sm: 8px;
+	--spacing-gutter-md: 16px;
+	--spacing-gutter-lg: 24px;
+	--spacing-gutter-xl: 32px;
+	--spacing-section-sm: 48px;
+	--spacing-section-lg: 80px;
+	--spacing-page-margin: 24px;
+
+	/* Fontes */
+	--font-display: 'Nunito', sans-serif;
+	--font-serif: 'Lora', serif;
+	--font-oversized: 'Nunito', sans-serif;
+	--font-headline: 'Nunito', sans-serif;
+	--font-title: 'Nunito', sans-serif;
+	--font-body: 'DM Sans', sans-serif;
+	--font-label: 'DM Sans', sans-serif;
+	--font-caption: 'DM Sans', sans-serif;
+
+	/* Tamanhos de texto (geram text-display-xl, text-headline-lg, etc.) */
+	--text-display-xl: 64px;
+	--text-display-xl--line-height: 70px;
+	--text-display-xl--letter-spacing: -1px;
+	--text-display-xl--font-weight: 800;
+
+	--text-display-xl-mobile: 44px;
+	--text-display-xl-mobile--line-height: 48px;
+	--text-display-xl-mobile--letter-spacing: -0.75px;
+	--text-display-xl-mobile--font-weight: 800;
+
+	--text-serif-accent: 64px;
+	--text-serif-accent--line-height: 70px;
+	--text-serif-accent--letter-spacing: -0.5px;
+	--text-serif-accent--font-weight: 700;
+
+	--text-serif-accent-mobile: 44px;
+	--text-serif-accent-mobile--line-height: 48px;
+	--text-serif-accent-mobile--letter-spacing: -0.5px;
+	--text-serif-accent-mobile--font-weight: 700;
+
+	--text-oversized-stat: 56px;
+	--text-oversized-stat--line-height: 62px;
+	--text-oversized-stat--letter-spacing: -1px;
+	--text-oversized-stat--font-weight: 800;
+
+	--text-oversized-stat-mobile: 44px;
+	--text-oversized-stat-mobile--line-height: 48px;
+	--text-oversized-stat-mobile--font-weight: 800;
+
+	--text-display-lg: 48px;
+	--text-display-lg--line-height: 56px;
+	--text-display-lg--letter-spacing: -0.5px;
+	--text-display-lg--font-weight: 800;
+
+	--text-display-lg-mobile: 38px;
+	--text-display-lg-mobile--line-height: 44px;
+	--text-display-lg-mobile--letter-spacing: -0.5px;
+	--text-display-lg-mobile--font-weight: 800;
+
+	--text-headline-lg: 40px;
+	--text-headline-lg--line-height: 48px;
+	--text-headline-lg--letter-spacing: -0.25px;
+	--text-headline-lg--font-weight: 800;
+
+	--text-headline-lg-mobile: 34px;
+	--text-headline-lg-mobile--line-height: 40px;
+	--text-headline-lg-mobile--letter-spacing: -0.25px;
+	--text-headline-lg-mobile--font-weight: 800;
+
+	--text-headline-md: 28px;
+	--text-headline-md--line-height: 36px;
+	--text-headline-md--font-weight: 700;
+
+	--text-headline-sm: 24px;
+	--text-headline-sm--line-height: 32px;
+	--text-headline-sm--font-weight: 700;
+
+	--text-title-md: 20px;
+	--text-title-md--line-height: 28px;
+	--text-title-md--font-weight: 700;
+
+	--text-body-lg: 20px;
+	--text-body-lg--line-height: 32px;
+	--text-body-lg--font-weight: 400;
+
+	--text-body-md: 18px;
+	--text-body-md--line-height: 28px;
+	--text-body-md--font-weight: 400;
+
+	--text-label-lg: 16px;
+	--text-label-lg--line-height: 24px;
+	--text-label-lg--font-weight: 500;
+
+	--text-label-md: 14px;
+	--text-label-md--line-height: 20px;
+	--text-label-md--font-weight: 500;
+
+	--text-caption: 14px;
+	--text-caption--line-height: 20px;
+	--text-caption--font-weight: 400;
+
+	/* Transições */
+	--ease-state-change: ease-out;
+	--ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+	--ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	line-height: 1 !important;
+	box-sizing: content-box;
+	overflow: hidden;
+	white-space: nowrap;
+	direction: ltr;
+	vertical-align: middle;
+}
+
+.texture-dots {
+	background-image: radial-gradient(rgba(72, 64, 103, 0.14) 1.25px, transparent 1.25px);
+	background-size: 22px 22px;
+}
+
+.texture-dots-dark {
+	background-image: radial-gradient(rgba(200, 183, 255, 0.14) 1.25px, transparent 1.25px);
+	background-size: 24px 24px;
+}
+
+.texture-grid {
+	background-image:
+		linear-gradient(to right, rgba(20, 24, 50, 0.045) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(20, 24, 50, 0.045) 1px, transparent 1px);
+	background-size: 32px 32px;
+}
+
+.word-texture-highlight {
+	background-image: linear-gradient(120deg, #fbb55e 0%, #fbb55e 100%);
+	background-repeat: no-repeat;
+	background-size: 100% 38%;
+	background-position: 0 86%;
+}
+
+@keyframes claria-marquee {
+	0% {
+		transform: translateX(0);
+	}
+	100% {
+		transform: translateX(-50%);
+	}
+}
+
+.marquee-track {
+	display: flex;
+	width: max-content;
+	animation: claria-marquee 32s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track {
+	animation-play-state: paused;
+}
+
+#claria-cursor {
+	display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+	body.has-custom-cursor #experimente,
+	body.has-custom-cursor #experimente * {
+		cursor: none !important;
+	}
+
+	#claria-cursor {
+		position: fixed;
+		top: 0;
+		left: 0;
+		pointer-events: none;
+		z-index: 9999;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		transform: translate3d(-100px, -100px, 0);
+		opacity: 0;
+		transition: opacity 160ms ease-out;
+	}
+
+	#claria-cursor.is-visible {
+		opacity: 1;
+	}
+
+	.cursor-dot {
+		width: 22px;
+		height: 22px;
+		border-radius: 9999px;
+		background-color: rgba(20, 24, 50, 0.14);
+		border: 2px solid #141832;
+		box-shadow: 0 0 0 3px rgba(157, 125, 255, 0.25);
+		transition:
+			transform 160ms ease-out,
+			background-color 160ms ease-out,
+			border-color 160ms ease-out;
+	}
+
+	#claria-cursor.is-hovering .cursor-dot {
+		transform: scale(1.75);
+		background-color: rgba(200, 183, 255, 0.35);
+		border-color: #9d7dff;
+	}
+
+	.cursor-hand-badge {
+		display: none;
+		width: 56px;
+		height: 56px;
+		border-radius: 9999px;
+		background-color: #fbb55e;
+		border: 2.5px solid #141832;
+		box-shadow: 0 10px 24px rgba(20, 24, 50, 0.22);
+		align-items: center;
+		justify-content: center;
+		color: #141832;
+		transition:
+			transform 150ms cubic-bezier(0.2, 0, 0, 1),
+			background-color 150ms ease-out;
+	}
+
+	#claria-cursor.is-demo .cursor-dot {
+		display: none;
+	}
+
+	#claria-cursor.is-demo .cursor-hand-badge {
+		display: flex;
+	}
+
+	#claria-cursor.is-demo.is-hovering .cursor-hand-badge {
+		transform: scale(1.14) rotate(-6deg);
+		background-color: #00c0e8;
+	}
+
+	#claria-cursor.is-demo.is-pressed .cursor-hand-badge {
+		transform: scale(0.92);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	#claria-cursor {
+		display: none !important;
+	}
+	.marquee-track {
+		animation: none !important;
+	}
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
