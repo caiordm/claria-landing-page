@@ -176,6 +176,16 @@
 	white-space: nowrap;
 	direction: ltr;
 	vertical-align: middle;
+	flex-shrink: 0;
+}
+
+.brand-mark {
+	width: 20px;
+	height: 26px;
+	flex-shrink: 0;
+	transition:
+		transform 150ms ease-out,
+		filter 150ms ease-out;
 }
 
 .texture-hero {

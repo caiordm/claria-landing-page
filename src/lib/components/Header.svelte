@@ -15,25 +15,25 @@
 		<nav aria-label="Navegação principal" class="hidden md:flex items-center gap-gutter-xl">
 			<a
 				href="/#experimente"
-				class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+				class="font-label text-label-lg text-light-on-surface-variant hover:text-violeta transition-colors duration-state-change"
 			>
 				Experimente
 			</a>
 			<a
 				href="/#como-funciona"
-				class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+				class="font-label text-label-lg text-light-on-surface-variant hover:text-violeta transition-colors duration-state-change"
 			>
 				Como funciona
 			</a>
 			<a
 				href="/#udl"
-				class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+				class="font-label text-label-lg text-light-on-surface-variant hover:text-violeta transition-colors duration-state-change"
 			>
 				Abordagem UDL
 			</a>
 			<a
 				href="/#duvidas"
-				class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+				class="font-label text-label-lg text-light-on-surface-variant hover:text-violeta transition-colors duration-state-change"
 			>
 				Dúvidas
 			</a>

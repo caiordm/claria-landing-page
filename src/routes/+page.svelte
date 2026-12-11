@@ -2,19 +2,51 @@
 	import InteractiveDemo from '#lib/components/InteractiveDemo.svelte';
 	import ActionMarquee from '#lib/components/ActionMarquee.svelte';
 
+	const SHEETS_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbzuKDK1EKn8-W99ztQR4vM9jLBGLmK3RGOgimjqGnn27TOO5rS5pishjkd8zA0Fnp4XwQ/exec';
+
 	let nome = $state('');
 	let email = $state('');
 	let escola = $state('');
-	let cargo = $state('coordenacao');
+	let cargo = $state('');
+	let website = $state(''); // campo honeypot invisível
+	let isSubmitting = $state(false);
 	let submitted = $state(false);
+	let submitError = $state('');
 
-	function handleDemoSubmit(e) {
+	async function handleDemoSubmit(e) {
 		e.preventDefault();
-		submitted = true;
-		nome = '';
-		email = '';
-		escola = '';
-		cargo = 'coordenacao';
+		if (isSubmitting) return;
+
+		isSubmitting = true;
+		submitError = '';
+		submitted = false;
+
+		try {
+			await fetch(SHEETS_WEBHOOK_URL, {
+				method: 'POST',
+				mode: 'no-cors',
+				headers: {
+					'Content-Type': 'text/plain;charset=utf-8'
+				},
+				body: JSON.stringify({
+					nome,
+					email,
+					escola,
+					cargo,
+					website
+				})
+			});
+
+			submitted = true;
+			nome = '';
+			email = '';
+			escola = '';
+			cargo = '';
+		} catch (err) {
+			submitError = 'Não foi possível enviar agora. Tente novamente em instantes.';
+		} finally {
+			isSubmitting = false;
+		}
 	}
 </script>
 
@@ -416,6 +448,16 @@
 			<div class="lg:col-span-7">
 				<form onsubmit={handleDemoSubmit} class="rounded-lg bg-light-surface border border-light-outline-variant p-6 sm:p-8 flex flex-col gap-5">
 					<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+						<!-- Campo invisível para filtrar bots -->
+						<input
+							type="text"
+							name="website"
+							bind:value={website}
+							tabindex="-1"
+							autocomplete="off"
+							class="hidden"
+							aria-hidden="true"
+						/>
 						<label class="flex flex-col gap-1.5">
 							<span class="font-label text-label-md text-light-on-surface">Nome completo</span>
 							<input
@@ -423,7 +465,7 @@
 								required
 								bind:value={nome}
 								placeholder="Ex.: Mariana Silva"
-								class="w-full px-5 py-3 rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-lavanda focus:outline-none transition-colors duration-state-change"
+								class="w-full px-5 py-3 rounded-md bg-light-surface border border-light-outline-variant sm:text-body-md  text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-lavanda focus:outline-none transition-colors duration-state-change"
 							/>
 						</label>
 
@@ -442,7 +484,7 @@
 									bind:value={email}
 									placeholder="coordenacao@escola.edu.br"
 									inputmode="email"
-									class="w-full pl-12 pr-5 py-3 rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-lavanda focus:outline-none transition-colors duration-state-change"
+									class="w-full pl-12 pr-5 py-3 rounded-md bg-light-surface border border-light-outline-variant sm:text-body-md  text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-lavanda focus:outline-none transition-colors duration-state-change"
 								/>
 							</div>
 						</label>
@@ -456,40 +498,45 @@
 								required
 								bind:value={escola}
 								placeholder="Ex.: Colégio Horizonte"
-								class="w-full px-5 py-3 rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-lavanda focus:outline-none transition-colors duration-state-change"
+								class="w-full px-5 py-3 rounded-md bg-light-surface border border-light-outline-variant sm:text-body-md  text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-lavanda focus:outline-none transition-colors duration-state-change"
 							/>
 						</label>
 
 						<label class="flex flex-col gap-1.5">
 							<span class="font-label text-label-md text-light-on-surface">Cargo</span>
-							<select
+							<input
+								type="text"
+								required
 								bind:value={cargo}
-								class="w-full px-5 py-3 rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-lavanda focus:outline-none transition-colors duration-state-change"
-							>
-								<option value="coordenacao">Coordenação pedagógica</option>
-								<option value="direcao">Direção / Mantenedor(a)</option>
-								<option value="aee">Educação inclusiva / AEE</option>
-								<option value="docente">Professor(a) regente</option>
-							</select>
+								placeholder="Ex.: Coordenador Pedagógico"
+								class="w-full px-5 py-3 rounded-md bg-light-surface border border-light-outline-variant sm:text-body-md  text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-lavanda focus:outline-none transition-colors duration-state-change"
+							/>
 						</label>
 					</div>
 
 					<div class="pt-2 flex flex-wrap items-center justify-between gap-4">
 						<button
 							type="submit"
-							class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ameixa focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.98] transition-colors duration-state-change ease-state-change"
+							disabled={isSubmitting}
+							class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-ameixa disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-[0.98] transition-colors duration-state-change ease-state-change"
 						>
-							<span>Agendar demonstração</span>
+							<span>{isSubmitting ? 'Enviando...' : 'Agendar demonstração'}</span>
 						</button>
 						<span class="font-caption text-caption text-light-on-surface-variant">
 							Retornamos em até 1 dia útil.
 						</span>
 					</div>
 
+					{#if submitError}
+						<div class="p-4 rounded-md bg-ambar-tint border border-light-primary text-light-on-surface" role="alert">
+							<p class="font-body text-body-md">{submitError}</p>
+						</div>
+					{/if}
+
 					{#if submitted}
 						<div class="p-4 rounded-md bg-ciano-tint border border-light-primary text-light-on-surface" role="status">
 							<p class="font-body text-body-md">
-								Recebemos seu pedido! Nossa equipe pedagógica enviará as opções de horário para o seu e-mail institucional.
+								Recebemos seu pedido! Nossa equipe enviará as opções de horário para o seu e-mail institucional.
 							</p>
 						</div>
 					{/if}
